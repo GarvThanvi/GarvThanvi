@@ -29,7 +29,7 @@ I also like reading, and you can find me live streaming projects and reviewing b
 
 **Projects**
 
-- [NoteFlow](https://voice-note-taking.vercel.app): a notes app you run by voice, with undo. [Code](https://github.com/GarvThanvi/voice-note-taking)
+- [NoteFlow](https://voice-note-taking.vercel.app): a notes app you run by voice. [Code](https://github.com/GarvThanvi/voice-note-taking)
 - [Flowline](https://kanban-board-websocket.vercel.app): a kanban board for teams that updates live. [Code](https://github.com/GarvThanvi/kanban-board-websocket)
 - [My Portfolio](https://garv-blue.vercel.app)
 
