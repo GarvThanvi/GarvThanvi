@@ -31,6 +31,6 @@ I also like reading, and you can find me live streaming projects and reviewing b
 
 - [NoteFlow](https://voice-note-taking.vercel.app): a notes app you run by voice, with undo. [Code](https://github.com/GarvThanvi/voice-note-taking)
 - [Flowline](https://kanban-board-websocket.vercel.app): a kanban board for teams that updates live. [Code](https://github.com/GarvThanvi/kanban-board-websocket)
-- [My portfolio](https://garv-blue.vercel.app): the knight above, on your time of day. Try tapping him. [Code](https://github.com/GarvThanvi/garv)
+- [My Portfolio](https://garv-blue.vercel.app)
 
 [Portfolio](https://garv-blue.vercel.app) · [LinkedIn](https://www.linkedin.com/in/garv-thanvi-133bb2259/) · [LeetCode](https://leetcode.com/u/user9832AE)
