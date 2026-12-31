@@ -7,6 +7,4 @@
   </a>
 </p>
 
-I'm a software developer at Qrata in Mumbai, working on backend systems and AI agents.
-
 [Portfolio](https://garv-blue.vercel.app) · [LinkedIn](https://www.linkedin.com/in/garv-thanvi-133bb2259/) · [LeetCode](https://leetcode.com/u/user9832AE) · [garvthanvi2512@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=garvthanvi2512@gmail.com)
